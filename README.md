@@ -3,13 +3,22 @@
 Lecteur de musique hors ligne pour Linux, avec pochettes, paroles et un style de disque japonais et de manga.
 Écrit en Python, PyQt6 et QML.
 
+![Bibliothèque de Hibiki](captures/bibliotheque.png)
+
+| Paroles synchronisées | Mes écoutes |
+|---|---|
+| ![Paroles et vinyle](captures/paroles.png) | ![Compteur d’écoutes](captures/ecoutes.png) |
+
+<sub>Artistes, titres, paroles et pochettes des captures sont inventés.</sub>
+
 - Recherche, téléchargement et import de fichiers, playlists, compteur d’écoutes.
 - Paroles synchronisées, couleurs tirées de l’image de fond.
 - Commandes multimédia (MPRIS) et statut Discord.
 
 ## Installer
 
-Il faut Python 3, PyQt6 (avec QtMultimedia et Qt Quick), PyGObject, `yt-dlp` et `ffmpeg`.
+Il faut Python 3, PyQt6 (avec QtMultimedia et Qt Quick), PyGObject, `yt-dlp`, `ffmpeg`
+et la police d’icônes Material Symbols Rounded.
 Facultatifs : `fpcalc` (Chromaprint) pour reconnaître les morceaux, `python-materialyoucolor` pour les couleurs.
 
 ```sh
