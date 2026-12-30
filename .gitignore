@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+# Brouillons liés à une machine et sélection personnelle
+tests/essai_*.py
+!tests/essai_gestion.py
+!tests/essai_import.py
+!tests/essai_reel.py
+tests/selection-artistes.json
